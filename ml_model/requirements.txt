@@ -1,0 +1,6 @@
+torch>=1.12
+sentence-transformers>=2.2.2
+scikit-learn
+pandas
+tqdm
+joblib

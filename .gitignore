@@ -1,0 +1,6 @@
+Backend/.env
+Backend/__pycache__
+Backend/myvenv
+Backend/uploads
+ml_model/venv
+SkillCred/node_modules
